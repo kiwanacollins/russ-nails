@@ -6,6 +6,8 @@ export const Media: CollectionConfig = {
     read: () => true,
   },
   upload: {
+    // The standalone server changes its working directory, so the volume path must be explicit.
+    staticDir: process.env.MEDIA_DIR || "media",
     imageSizes: [
       {
         name: "productCard",

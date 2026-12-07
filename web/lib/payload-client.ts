@@ -27,6 +27,8 @@ interface PayloadProductsResponse {
 }
 
 const payloadBaseUrl = process.env.PAYLOAD_API_URL?.replace(/\/$/, "");
+// Browsers and the image optimizer need the public CMS address, not the internal Docker one.
+const payloadMediaUrl = process.env.PAYLOAD_PUBLIC_SERVER_URL?.replace(/\/$/, "") || payloadBaseUrl;
 
 function toAbsoluteMediaUrl(url: string): string {
   if (!url) {
@@ -37,11 +39,11 @@ function toAbsoluteMediaUrl(url: string): string {
     return url;
   }
 
-  if (!payloadBaseUrl) {
+  if (!payloadMediaUrl) {
     return url;
   }
 
-  return `${payloadBaseUrl}${url.startsWith("/") ? "" : "/"}${url}`;
+  return `${payloadMediaUrl}${url.startsWith("/") ? "" : "/"}${url}`;
 }
 
 function normalizeImages(images: PayloadProductDoc["images"]): ProductImage[] {

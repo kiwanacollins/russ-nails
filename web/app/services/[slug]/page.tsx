@@ -22,8 +22,8 @@ type ServiceDetailContent = {
 
 const serviceDetailContent: Record<string, ServiceDetailContent> = {
   "gel-extensions": {
-    imageUrl: "/images/russ-nails-kampala-hot-pink-ombre-almond-nails.webp",
-    imageAlt: "Hot pink ombre almond gel extension manicure",
+    imageUrl: "/images/russ-nails-kampala-leopard-french-stiletto-nails.webp",
+    imageAlt: "Leopard French stiletto gel extension set",
     lead:
       "Structured extensions designed for elegant length, balanced shape, and long-wear polish retention.",
     includes: [
@@ -44,8 +44,8 @@ const serviceDetailContent: Record<string, ServiceDetailContent> = {
     ],
   },
   "gel-overlay": {
-    imageUrl: "/images/russ-nails-kampala-soft-pink-square-acrylic-nails.webp",
-    imageAlt: "Soft pink square gel overlay finish",
+    imageUrl: "/images/russ-nails-kampala-pink-shimmer-almond-nails.webp",
+    imageAlt: "Pink shimmer almond gel overlay",
     lead:
       "A strengthening gel layer over natural nails to improve resilience while keeping a refined natural profile.",
     includes: [
@@ -66,8 +66,8 @@ const serviceDetailContent: Record<string, ServiceDetailContent> = {
     ],
   },
   "gel-manicure": {
-    imageUrl: "/images/russ-nails-kampala-pink-square-french-tip-nails.webp",
-    imageAlt: "Pink square french tip gel manicure color application",
+    imageUrl: "/images/russ-nails-kampala-burgundy-almond-gel-nails.webp",
+    imageAlt: "Glossy burgundy almond gel manicure",
     lead:
       "Clean prep and precision gel color application for a polished manicure that keeps its shine through busy weeks.",
     includes: [

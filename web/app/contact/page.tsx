@@ -20,7 +20,7 @@ export default function ContactPage() {
   const primaryContactNumber = "256762267569";
   const secondaryContactNumber = "256708420038";
   const studioMapLink = "https://maps.app.goo.gl/rUMVkgobb3uBxKnu7";
-  const heroImageUrl = "/images/russ-nails-kampala-leopard-print-almond-nails.webp";
+  const heroImageUrl = "/images/russ-nails-kampala-gold-french-marble-accent-nails.webp";
 
   const whatsappPrimaryLink = buildWhatsAppLink(
     process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? primaryContactNumber,

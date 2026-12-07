@@ -6,6 +6,7 @@ import sharp from "sharp";
 import { Media } from "./collections/Media";
 import { Products } from "./collections/Products";
 import { Users } from "./collections/Users";
+import { migrations } from "./migrations";
 
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
@@ -17,6 +18,8 @@ export default buildConfig({
     pool: {
       connectionString: process.env.DATABASE_URI || "",
     },
+    // Production never auto-pushes the schema, so apply migrations when the server boots.
+    prodMigrations: migrations,
   }),
   collections: [Users, Media, Products],
   admin: {

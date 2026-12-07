@@ -31,6 +31,7 @@ export const metadata: Metadata = {
     description:
       "Looking for a luxury nail salon in Kampala? Russ Nails offers Russian manicures, gel extensions, bridal nail packages, and custom nail art with premium care.",
     type: "website",
+    images: [{ url: "/images/og-russ-nails.jpg", width: 1200, height: 630 }],
   },
 };
 
@@ -248,8 +249,8 @@ export default function Home() {
           <div className="grid md:grid-cols-2">
             <div className="relative min-h-80 md:min-h-140">
               <Image
-                src="/images/russ-nails-kampala-soft-pink-square-acrylic-nails.webp"
-                alt="Soft pink square acrylic nails with a clean luxury finish"
+                src="/images/russ-nails-kampala-pink-white-ombre-square-nails.webp"
+                alt="Milky pink to white ombre square nails with a clean luxury finish"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"
@@ -297,8 +298,8 @@ export default function Home() {
           <div className="grid md:grid-cols-2">
             <div className="relative min-h-90 md:min-h-168">
               <Image
-                src="/images/russ-nails-kampala-white-glitter-accent-square-nails.webp"
-                alt="White glitter accent square nails photographed at the studio"
+                src="/images/russ-nails-kampala-french-tips-leaf-art-nails.webp"
+                alt="Square French tips with a hand painted leaf accent"
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover"
@@ -437,7 +438,7 @@ export default function Home() {
           </span>
         </div>
 
-        <div className="luxury-card h-110 overflow-hidden bg-[#4b5b49] sm:h-140">
+        <div className="luxury-card h-110 overflow-hidden bg-[#4b5b49]! sm:h-140">
           <CircularGallery
             items={galleryItems}
             bend={1.1}
@@ -559,9 +560,6 @@ export default function Home() {
             <p className="text-sm tracking-[0.18em] text-brand-cocoa/70 uppercase">Kampala Nail Care Blog</p>
             <h2 className="mt-2 font-serif text-3xl text-brand-cocoa sm:text-4xl">Nail Tips, Trends, and Bridal Prep Guides</h2>
           </div>
-          <Link href="/contact" className="text-sm font-semibold text-brand-cocoa underline-offset-4 hover:underline">
-            Read more tips
-          </Link>
         </div>
 
         <div className="grid gap-6 md:grid-cols-2">
@@ -587,7 +585,7 @@ export default function Home() {
                     href="/contact"
                     className="mt-4 inline-flex text-xs font-semibold tracking-[0.14em] text-brand-cocoa/75 uppercase transition hover:text-brand-cocoa"
                   >
-                    Continue Reading →
+                    Ask our team →
                   </Link>
                 </div>
               </div>

@@ -11,16 +11,16 @@ type ServicesShowcaseSectionProps = {
 
 const serviceVisuals: Record<string, { imageUrl: string; alt: string }> = {
   "gel-extensions": {
-    imageUrl: "/images/russ-nails-kampala-hot-pink-ombre-almond-nails.webp",
-    alt: "Gel extension treatment with hot pink ombre almond nails",
+    imageUrl: "/images/russ-nails-kampala-leopard-french-stiletto-nails.webp",
+    alt: "Leopard French stiletto gel extension set",
   },
   "gel-overlay": {
-    imageUrl: "/images/russ-nails-kampala-soft-pink-square-acrylic-nails.webp",
-    alt: "Gel overlay manicure close-up with soft pink square nails",
+    imageUrl: "/images/russ-nails-kampala-pink-shimmer-almond-nails.webp",
+    alt: "Pink shimmer almond gel overlay",
   },
   "gel-manicure": {
-    imageUrl: "/images/russ-nails-kampala-pink-square-french-tip-nails.webp",
-    alt: "Gel manicure styling with pink square french tips",
+    imageUrl: "/images/russ-nails-kampala-burgundy-almond-gel-nails.webp",
+    alt: "Glossy burgundy almond gel manicure",
   },
   "gel-toe-nails": {
     imageUrl: "/images/russ-nails-kampala-white-polka-dot-french-tips.webp",

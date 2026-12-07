@@ -43,12 +43,31 @@ export const metadata: Metadata = {
     shortcut: "/favicon-32.png",
   },
   manifest: "/site.webmanifest",
+  alternates: { canonical: "./" },
   openGraph: {
     title: "Russ Nails | Luxury Nail Studio Kampala",
     description:
       "Book premium nail services in Kampala and shop curated nail products.",
     type: "website",
-    images: [{ url: "/favicon-512.png", width: 512, height: 512 }],
+    images: [{ url: "/images/og-russ-nails.jpg", width: 1200, height: 630 }],
+  },
+};
+
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
+
+const salonJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "NailSalon",
+  name: "Russ Nails",
+  url: siteUrl,
+  image: `${siteUrl}/images/og-russ-nails.jpg`,
+  logo: `${siteUrl}/russ-logo.png`,
+  telephone: ["+256762267569", "+256708420038"],
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Metropole House",
+    addressLocality: "Kampala",
+    addressCountry: "UG",
   },
 };
 
@@ -61,6 +80,10 @@ export default function RootLayout({
     <html lang="en" className={cn("h-full", bodyFont.variable, headingFont.variable, "font-sans", geist.variable)}>
       <body className="min-h-full bg-background font-sans text-ink antialiased">
         <div className="relative flex min-h-full flex-col">
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(salonJsonLd) }}
+          />
           <AOSInit />
           <SiteHeader />
           <main className="flex-1 overflow-x-clip">{children}</main>

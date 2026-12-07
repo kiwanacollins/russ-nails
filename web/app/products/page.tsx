@@ -5,7 +5,7 @@ import { getProducts } from "@/lib/payload-client";
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "Shop the Russ Nails curated product catalog managed through Payload CMS for premium aftercare and polish essentials.",
+    "Shop Russ Nails aftercare and polish essentials in Kampala and order on WhatsApp.",
 };
 
 export const revalidate = 60;
@@ -19,8 +19,8 @@ export default async function ProductsPage() {
         <p className="text-sm tracking-[0.18em] text-brand-cocoa/70 uppercase">Shop</p>
         <h1 className="mt-3 font-serif text-4xl text-brand-cocoa sm:text-5xl">Curated Product Collection</h1>
         <p className="mt-4 max-w-3xl text-sm leading-7 text-muted sm:text-base">
-          Product data is sourced from Payload CMS while the storefront experience stays fully coded
-          in Next.js for performance and design control.
+          Salon aftercare and polish essentials to keep your set fresh between appointments. Order
+          any item directly on WhatsApp.
         </p>
       </header>
 

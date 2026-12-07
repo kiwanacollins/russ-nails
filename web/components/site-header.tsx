@@ -226,6 +226,13 @@ export function SiteHeader() {
                             </li>
                           ))}
                         </ul>
+                        <Link
+                          href="/services"
+                          onClick={closeNavigationOverlays}
+                          className="mt-4 inline-flex text-xs font-semibold tracking-[0.16em] text-[#8d4f5e] uppercase underline-offset-4 hover:underline"
+                        >
+                          View all services &amp; prices
+                        </Link>
                       </div>
                     </div>
                   </div>
