@@ -60,6 +60,17 @@ export function SiteFooter() {
             <p className="text-sm leading-snug text-brand-cocoa/90 sm:text-base">
               Russ Nails &copy;{new Date().getFullYear()} - All Rights Reserved.
             </p>
+            <p className="text-sm leading-snug text-brand-cocoa/90 sm:text-base">
+              Design by{" "}
+              <a
+                href="https://kicowebdesign.com/"
+                target="_blank"
+                rel="noopener"
+                className="font-semibold transition hover:text-brand-clay"
+              >
+                Kico Web Design
+              </a>
+            </p>
           </div>
         </div>
 
